@@ -1,0 +1,164 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  color:#333;
+  line-height:1.6;
+}
+
+.container{
+  width:90%;
+  max-width:1100px;
+  margin:auto;
+}
+
+/* NAVBAR */
+.navbar{
+  padding:20px 0;
+}
+
+.nav-flex{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-weight:bold;
+  letter-spacing:2px;
+}
+
+nav a{
+  margin-right:20px;
+  text-decoration:none;
+  color:#333;
+}
+
+/* BUTTONS */
+button{
+  border:none;
+  padding:12px 20px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.btn-blue{
+  background:#5267df;
+  color:#fff;
+}
+
+.btn-gray{
+  background:#f1f1f1;
+}
+
+.btn-red{
+  background:#fa5959;
+  color:#fff;
+}
+
+/* HERO */
+.hero{
+  padding:80px 0;
+}
+
+.hero-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+}
+
+.hero-image{
+  height:300px;
+  background:#5267df;
+  border-radius:20px 0 0 20px;
+}
+
+/* FEATURES */
+.features-title{
+  text-align:center;
+  padding:60px 20px;
+}
+
+.feature{
+  padding:80px 0;
+}
+
+.feature-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+}
+
+.feature-image{
+  height:250px;
+  background:#e1e5ff;
+  border-radius:0 20px 20px 0;
+}
+
+.reverse .feature-image{
+  border-radius:20px 0 0 20px;
+}
+
+/* NEWSLETTER */
+.newsletter{
+  background:#5267df;
+  color:#fff;
+  text-align:center;
+  padding:70px 20px;
+}
+
+.newsletter form{
+  margin-top:20px;
+  display:flex;
+  justify-content:center;
+  gap:10px;
+}
+
+.newsletter input{
+  padding:12px;
+  width:250px;
+  border-radius:6px;
+  border:none;
+}
+
+/* FOOTER */
+.footer{
+  background:#242a45;
+  color:#fff;
+  padding:30px 0;
+}
+
+.footer-flex{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.footer a{
+  color:#fff;
+  margin-left:15px;
+  text-decoration:none;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .hero-grid,
+  .feature-grid{
+    grid-template-columns:1fr;
+    text-align:center;
+  }
+
+  .newsletter form{
+    flex-direction:column;
+  }
+
+  nav{
+    display:none;
+  }
+}
